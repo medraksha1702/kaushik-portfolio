@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kaushik Koshti - Biomedical Engineer Portfolio" />
+  <title>Kaushik Koshti | Biomedical Engineer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-heartbeat"></i></span>
+        <span class="logo-text">Kaushik Koshti</span>
+      </a>
+
+      <!-- Hamburger for mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <button onclick="window.print()" class="btn-nav-resume">
+            <i class="fas fa-download"></i> Resume
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="hero">
+    <!-- ECG waveform canvas — animated hospital monitor line -->
+    <canvas class="hero-ecg-canvas" id="ecgCanvas" aria-hidden="true"></canvas>
+
+    <!-- Subtle floating medical field icons in the background -->
+    <div class="hero-float-icons" aria-hidden="true">
+      <i class="fas fa-heartbeat      ficon" style="--x:7%;  --y:16%; --dur:9s;  --sz:3rem;   --op:0.08; --dl:-1s"></i>
+      <i class="fas fa-stethoscope   ficon" style="--x:86%; --y:13%; --dur:11s; --sz:2.8rem; --op:0.08; --dl:-3s"></i>
+      <i class="fas fa-dna           ficon" style="--x:81%; --y:64%; --dur:10s; --sz:2.5rem; --op:0.07; --dl:-5s"></i>
+      <i class="fas fa-microscope    ficon" style="--x:9%;  --y:69%; --dur:13s; --sz:2.6rem; --op:0.07; --dl:-2s"></i>
+      <i class="fas fa-brain         ficon" style="--x:48%; --y:5%;  --dur:8s;  --sz:2.2rem; --op:0.07; --dl:-4s"></i>
+      <i class="fas fa-syringe       ficon" style="--x:93%; --y:47%; --dur:12s; --sz:2.4rem; --op:0.08; --dl:-7s"></i>
+      <i class="fas fa-lungs         ficon" style="--x:3%;  --y:50%; --dur:10s; --sz:2.8rem; --op:0.07; --dl:-6s"></i>
+      <i class="fas fa-hospital-symbol ficon" style="--x:55%;--y:81%; --dur:8.5s;--sz:2rem;  --op:0.08; --dl:-3.5s"></i>
+      <i class="fas fa-pills         ficon" style="--x:26%; --y:82%; --dur:9.5s;--sz:2.2rem; --op:0.07; --dl:-1.5s"></i>
+      <i class="fas fa-flask         ficon" style="--x:70%; --y:85%; --dur:7s;  --sz:1.8rem; --op:0.08; --dl:-8s"></i>
+    </div>
+
+    <!-- Floating glass stat cards — desktop only -->
+    <div class="hero-glass-stats" aria-hidden="true">
+      <div class="hgs-card" style="--ed:0.9s">
+        <div class="hgs-icon hgs-gold"><i class="fas fa-medal"></i></div>
+        <div class="hgs-text">
+          <strong>Gold Medalist</strong>
+          <span>B.Tech – BMI, GU</span>
+        </div>
+      </div>
+      <div class="hgs-card hgs-right" style="--ed:1.3s">
+        <div class="hgs-icon hgs-cyan"><i class="fas fa-rocket"></i></div>
+        <div class="hgs-text">
+          <strong>K2 Enterprise</strong>
+          <span>Founder &amp; Owner</span>
+        </div>
+      </div>
+      <div class="hgs-card" style="--ed:1.7s">
+        <div class="hgs-icon hgs-teal"><i class="fas fa-briefcase-medical"></i></div>
+        <div class="hgs-text">
+          <strong>6+ Years</strong>
+          <span>Field Experience</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-up">
+        <i class="fas fa-medal"></i> Gold Medalist · B.Tech BMI &nbsp;|&nbsp; <i class="fas fa-rocket"></i> Founder, K2 Enterprise
+      </div>
+
+      <h1 class="hero-name animate-fade-up delay-1">
+        <span class="name-first">KAUSHIK</span>
+        <span class="name-last">KOSHTI</span>
+      </h1>
+
+      <p class="hero-title animate-fade-up delay-2">
+        <span class="title-icon"><i class="fas fa-stethoscope"></i></span>
+        Biomedical Engineer
+      </p>
+
+      <p class="hero-subtitle animate-fade-up delay-3">
+        Biomedical equipment service &amp; sales entrepreneur · Founder of <strong style="color:#ffd700;">K2 Enterprise</strong> · Serving Sterling Accuris, Unipath, Supratech &amp; more
+      </p>
+
+      <!-- Contact quick-links -->
+      <div class="hero-contacts animate-fade-up delay-4">
+        <a href="tel:+919724841765" class="hero-contact-btn">
+          <i class="fas fa-phone"></i>
+          <span>+91 9724841765</span>
+        </a>
+        <a href="mailto:kaushikkoshti628@gmail.com" class="hero-contact-btn">
+          <i class="fas fa-envelope"></i>
+          <span>kaushikkoshti628@gmail.com</span>
+        </a>
+        <span class="hero-contact-btn location">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Ahmedabad, Gujarat</span>
+        </span>
+      </div>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta animate-fade-up delay-5">
+        <a href="#contact" class="btn-primary">
+          <i class="fas fa-paper-plane"></i> Get In Touch
+        </a>
+        <button onclick="window.print()" class="btn-secondary">
+          <i class="fas fa-download"></i> Download Resume
+        </button>
+        <a href="#about" class="btn-outline">
+          <i class="fas fa-chevron-down"></i> Explore
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-divider"><span></span></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- Profile card -->
+        <div class="about-profile animate-slide-left">
+          <div class="profile-card">
+            <div class="profile-avatar">
+              <i class="fas fa-user-md"></i>
+            </div>
+            <div class="profile-info">
+              <h3>Kaushik Koshti</h3>
+              <p>Biomedical Engineer &amp; Entrepreneur</p>
+              <div class="profile-stats">
+                <div class="stat-item">
+                  <span class="stat-number" data-target="6">0</span>
+                  <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number" data-target="3">0</span>
+                  <span class="stat-label">Companies</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number" data-target="10">0</span>
+                  <span class="stat-label">Projects</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick info cards -->
+          <div class="quick-info">
+            <div class="info-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">Ahmedabad, Gujarat, India</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <span class="info-label">Education</span>
+                <span class="info-value">B.Tech – BMI (Gold Medalist)</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-building"></i>
+              <div>
+                <span class="info-label">Current Venture</span>
+                <span class="info-value">Founder, K2 Enterprise</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- About text -->
+        <div class="about-text animate-slide-right">
+          <h3>Biomedical Engineer &amp; Healthcare Entrepreneur</h3>
+          <p class="about-intro">
+            A dedicated and results-driven Biomedical Engineer with over <strong>6 years of experience</strong> in hospital biomedical equipment management, procurement, and maintenance. A proud <strong>Gold Medalist</strong> in B.Tech Biomedical Instrumentation from Gujarat University — and now the <strong>Founder of K2 Enterprise</strong>, a growing biomedical service and sales venture.
+          </p>
+          <p>
+            I specialize in the installation, calibration, and preventive maintenance of sophisticated medical equipment across critical departments including ICU, OT, Emergency, and Radiology. Through <strong>K2 Enterprise</strong>, I provide professional biomedical service and sales support to leading healthcare organizations including Sterling Accuris, Unipath, Supratech, and several other companies across Gujarat.
+          </p>
+          <p>
+            Throughout my career, I have successfully managed vendor relationships, ensured regulatory compliance (NABH/JCI), and led multi-disciplinary teams to maintain uninterrupted clinical operations. I thrive in fast-paced healthcare environments where precision and reliability are paramount.
+          </p>
+
+          <!-- Objective box -->
+          <div class="objective-box">
+            <div class="objective-icon">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <div class="objective-content">
+              <h4>Career Objective</h4>
+              <p>Achieve high career growth through continuous learning and utilize my skills in administration, procurement, and management of hospital resources in a professional environment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE SECTION ===================== -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Career Journey</span>
+        <h2 class="section-title">Work Experience</h2>
+        <div class="section-divider"><span></span></div>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Job 0: K2 Enterprise — Own Venture -->
+        <div class="timeline-item animate-fade-up">
+          <div class="timeline-marker founder-marker">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <div class="timeline-content current founder-card">
+            <div class="job-header">
+              <div class="job-meta">
+                <span class="job-badge founder-badge">Founder &amp; Owner</span>
+                <span class="job-duration">
+                  <i class="fas fa-calendar-alt"></i> 2025 – Present
+                </span>
+              </div>
+              <h3 class="job-title">Founder &amp; Proprietor</h3>
+              <p class="job-company">
+                <i class="fas fa-building"></i>
+                K2 Enterprise, Ahmedabad
+              </p>
+            </div>
+
+            <div class="k2-intro">
+              <p>Established <strong>K2 Enterprise</strong> — a dedicated biomedical equipment service and sales business providing end-to-end solutions to hospitals, diagnostic centers, and healthcare organizations across Gujarat. The venture is growing steadily with strong partnerships with leading companies.</p>
+            </div>
+
+            <!-- Client logos / partner strip -->
+            <div class="k2-partners">
+              <span class="k2-partner-label"><i class="fas fa-handshake"></i> Serving &amp; Partnered With:</span>
+              <div class="k2-partner-list">
+                <span class="k2-partner-tag">
+                  <i class="fas fa-hospital"></i> Sterling Accuris
+                </span>
+                <span class="k2-partner-tag">
+                  <i class="fas fa-flask"></i> Unipath
+                </span>
+                <span class="k2-partner-tag">
+                  <i class="fas fa-microscope"></i> Supratech
+                </span>
+                <span class="k2-partner-tag">
+                  <i class="fas fa-plus-circle"></i> &amp; Other Companies
+                </span>
+              </div>
+            </div>
+
+            <div class="job-responsibilities">
+              <h4>Key Activities</h4>
+              <ul class="resp-list">
+                <li><i class="fas fa-check-circle"></i> Providing biomedical equipment service, calibration, and preventive maintenance to multiple healthcare clients</li>
+                <li><i class="fas fa-check-circle"></i> Sales and supply of medical consumables, spare parts, and equipment accessories for hospitals and labs</li>
+                <li><i class="fas fa-check-circle"></i> Managing AMC/CMC contracts independently, delivering timely service for critical medical devices</li>
+                <li><i class="fas fa-check-circle"></i> Building and maintaining strong client relationships with Sterling Accuris, Unipath, Supratech, and other healthcare organizations</li>
+                <li><i class="fas fa-check-circle"></i> Handling procurement, vendor coordination, and logistics for equipment supply and spare parts</li>
+                <li><i class="fas fa-check-circle"></i> Managing complete business operations including invoicing, documentation, and client support</li>
+              </ul>
+            </div>
+
+            <div class="job-tags">
+              <span class="tag tag-gold">Entrepreneurship</span>
+              <span class="tag">Biomedical Service</span>
+              <span class="tag">Equipment Sales</span>
+              <span class="tag">AMC Management</span>
+              <span class="tag">Client Relations</span>
+              <span class="tag">Business Operations</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 1: Sterling Accuris -->
+        <div class="timeline-item animate-fade-up delay-1">
+          <div class="timeline-marker">
+            <i class="fas fa-briefcase-medical"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="job-header">
+              <div class="job-meta">
+                <span class="job-badge past-badge">Sept 2019 – Nov 2025</span>
+                <span class="job-duration">
+                  <i class="fas fa-calendar-alt"></i> 6 Years 2 Months
+                </span>
+              </div>
+              <h3 class="job-title">Biomedical Engineer</h3>
+              <p class="job-company">
+                <i class="fas fa-hospital"></i>
+                Sterling Accuris Wellness Pvt. Ltd., Ahmedabad
+              </p>
+            </div>
+
+            <div class="job-responsibilities">
+              <h4>Key Responsibilities</h4>
+              <ul class="resp-list">
+                <li><i class="fas fa-check-circle"></i> Installation, calibration, and preventive maintenance (PPM) of all medical equipment across ICU, OT, Emergency, and general wards</li>
+                <li><i class="fas fa-check-circle"></i> Coordinate with OEMs and third-party vendors for AMC/CMC contracts and spare parts procurement</li>
+                <li><i class="fas fa-check-circle"></i> Maintain comprehensive equipment registers, service logs, and breakdown reports as per NABH standards</li>
+                <li><i class="fas fa-check-circle"></i> Conduct staff training sessions on safe equipment operation and basic troubleshooting</li>
+                <li><i class="fas fa-check-circle"></i> Manage biomedical equipment inventory and ensure minimum downtime for critical life-support devices</li>
+                <li><i class="fas fa-check-circle"></i> Oversee procurement process including vendor evaluation, quotation comparison, and purchase order generation</li>
+                <li><i class="fas fa-check-circle"></i> Assist in NABH accreditation audits and maintain compliance documentation</li>
+                <li><i class="fas fa-check-circle"></i> Perform electrical safety testing of all patient-connected equipment</li>
+              </ul>
+            </div>
+
+            <div class="job-tags">
+              <span class="tag">NABH Compliance</span>
+              <span class="tag">PPM</span>
+              <span class="tag">Procurement</span>
+              <span class="tag">Vendor Management</span>
+              <span class="tag">ICU Equipment</span>
+              <span class="tag">Staff Training</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 2: Sanjivani -->
+        <div class="timeline-item animate-fade-up delay-1">
+          <div class="timeline-marker">
+            <i class="fas fa-hospital-alt"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="job-header">
+              <div class="job-meta">
+                <span class="job-badge past-badge">Previous</span>
+                <span class="job-duration">
+                  <i class="fas fa-calendar-alt"></i> Jun 2018 – Aug 2019
+                </span>
+              </div>
+              <h3 class="job-title">Biomedical Engineer</h3>
+              <p class="job-company">
+                <i class="fas fa-hospital"></i>
+                Sanjivani Super Speciality Hospital Pvt. Ltd., Ahmedabad
+              </p>
+            </div>
+
+            <div class="job-responsibilities">
+              <h4>Key Responsibilities</h4>
+              <ul class="resp-list">
+                <li><i class="fas fa-check-circle"></i> Managed maintenance and repair of biomedical equipment including ventilators, defibrillators, monitors, and infusion pumps</li>
+                <li><i class="fas fa-check-circle"></i> Coordinated with clinical staff for timely resolution of equipment faults and breakdowns</li>
+                <li><i class="fas fa-check-circle"></i> Maintained detailed service records and ensured calibration schedules were adhered to</li>
+                <li><i class="fas fa-check-circle"></i> Supported procurement activities and assisted department heads in equipment selection</li>
+                <li><i class="fas fa-check-circle"></i> Ensured safety and functionality of all medical devices in compliance with hospital protocols</li>
+                <li><i class="fas fa-check-circle"></i> Liaised with vendors and service engineers for warranty claims and repair escalations</li>
+              </ul>
+            </div>
+
+            <div class="job-tags">
+              <span class="tag">Equipment Maintenance</span>
+              <span class="tag">Calibration</span>
+              <span class="tag">Ventilators</span>
+              <span class="tag">Defibrillators</span>
+              <span class="tag">Infusion Pumps</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS SECTION ===================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Expertise</span>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="section-divider"><span></span></div>
+      </div>
+
+      <div class="skills-wrapper">
+
+        <!-- Animated Skill Bars -->
+        <div class="skill-bars animate-slide-left">
+          <h3 class="skills-subtitle"><i class="fas fa-chart-bar"></i> Proficiency Levels</h3>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Biomedical Equipment Maintenance</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="95"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">NABH / JCI Compliance &amp; Documentation</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="90"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Procurement &amp; Vendor Management</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="88"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">ICU / OT Equipment Operation</span>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="92"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Electrical Safety Testing</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="85"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">MS Office (Word, Excel, PowerPoint)</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="80"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Hospital Management Systems (HMS)</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="75"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Core Competencies + Technical Tools -->
+        <div class="skills-right animate-slide-right">
+
+          <!-- Core Competencies -->
+          <div class="competencies">
+            <h3 class="skills-subtitle"><i class="fas fa-cogs"></i> Core Competencies</h3>
+            <div class="competency-grid">
+              <div class="comp-card">
+                <i class="fas fa-tools"></i>
+                <span>PPM &amp; Breakdown Maintenance</span>
+              </div>
+              <div class="comp-card">
+                <i class="fas fa-file-medical"></i>
+                <span>Documentation &amp; Reporting</span>
+              </div>
+              <div class="comp-card">
+                <i class="fas fa-handshake"></i>
+                <span>Vendor Negotiation</span>
+              </div>
+              <div class="comp-card">
+                <i class="fas fa-users"></i>
+                <span>Team Leadership</span>
+              </div>
+              <div class="comp-card">
+                <i class="fas fa-shield-alt"></i>
+                <span>NABH Audit Support</span>
+              </div>
+              <div class="comp-card">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <span>Staff Training</span>
+              </div>
+              <div class="comp-card">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Procurement Planning</span>
+              </div>
+              <div class="comp-card">
+                <i class="fas fa-heartbeat"></i>
+                <span>Patient Safety Protocols</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Equipment Expertise -->
+          <div class="equipment-expertise">
+            <h3 class="skills-subtitle"><i class="fas fa-microscope"></i> Equipment Expertise</h3>
+            <div class="equipment-tags">
+              <span class="equip-tag"><i class="fas fa-lungs"></i> Ventilators</span>
+              <span class="equip-tag"><i class="fas fa-heart"></i> Defibrillators</span>
+              <span class="equip-tag"><i class="fas fa-monitor-heart-rate"></i> Patient Monitors</span>
+              <span class="equip-tag"><i class="fas fa-syringe"></i> Infusion Pumps</span>
+              <span class="equip-tag"><i class="fas fa-wave-square"></i> ECG Machines</span>
+              <span class="equip-tag"><i class="fas fa-radiation"></i> X-Ray Systems</span>
+              <span class="equip-tag"><i class="fas fa-thermometer"></i> Autoclave</span>
+              <span class="equip-tag"><i class="fas fa-vials"></i> Lab Analyzers</span>
+              <span class="equip-tag"><i class="fas fa-baby"></i> Infant Warmers</span>
+              <span class="equip-tag"><i class="fas fa-microscope"></i> Ultrasound Units</span>
+              <span class="equip-tag"><i class="fas fa-eye"></i> OT Lights</span>
+              <span class="equip-tag"><i class="fas fa-bed"></i> ICU Beds</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION SECTION ===================== -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Academic Background</span>
+        <h2 class="section-title">Education</h2>
+        <div class="section-divider"><span></span></div>
+      </div>
+
+      <div class="education-grid">
+
+        <div class="edu-card animate-fade-up gold-card">
+          <div class="edu-icon">
+            <i class="fas fa-medal"></i>
+          </div>
+          <div class="edu-body">
+            <span class="edu-badge gold-badge">Gold Medalist</span>
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <h4>Biomedical Instrumentation (BMI)</h4>
+            <p class="edu-university">
+              <i class="fas fa-university"></i> Gujarat University, Ahmedabad
+            </p>
+            <div class="edu-meta">
+              <span><i class="fas fa-calendar"></i> 2014 – 2018</span>
+              <span class="edu-highlight"><i class="fas fa-trophy"></i> Highest Academic Honors</span>
+            </div>
+            <p class="edu-desc">Completed four-year engineering degree with specialization in biomedical instrumentation, medical imaging, hospital information systems, and clinical engineering. Awarded Gold Medal for outstanding academic performance.</p>
+          </div>
+        </div>
+
+        <div class="edu-card animate-fade-up delay-1">
+          <div class="edu-icon">
+            <i class="fas fa-school"></i>
+          </div>
+          <div class="edu-body">
+            <span class="edu-badge">Higher Secondary</span>
+            <h3>HSC (Class XII)</h3>
+            <h4>Science Stream (PCM &amp; Biology)</h4>
+            <p class="edu-university">
+              <i class="fas fa-university"></i> Gujarat Secondary and Higher Secondary Education Board (GSEB)
+            </p>
+            <div class="edu-meta">
+              <span><i class="fas fa-calendar"></i> 2014</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card animate-fade-up delay-2">
+          <div class="edu-icon">
+            <i class="fas fa-book"></i>
+          </div>
+          <div class="edu-body">
+            <span class="edu-badge">Secondary</span>
+            <h3>SSC (Class X)</h3>
+            <h4>General Education</h4>
+            <p class="edu-university">
+              <i class="fas fa-university"></i> Gujarat Secondary and Higher Secondary Education Board (GSEB)
+            </p>
+            <div class="edu-meta">
+              <span><i class="fas fa-calendar"></i> 2012</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Technical Training -->
+      <div class="training-section">
+        <h3 class="training-title">
+          <i class="fas fa-certificate"></i> Technical Training &amp; Certifications
+        </h3>
+        <div class="training-grid">
+          <div class="training-card animate-fade-up">
+            <div class="training-icon blue">
+              <i class="fas fa-hospital-symbol"></i>
+            </div>
+            <div class="training-info">
+              <h4>Biomedical Equipment Management</h4>
+              <p>Preventive maintenance, calibration &amp; troubleshooting of advanced medical devices</p>
+              <span class="training-type">Professional Training</span>
+            </div>
+          </div>
+          <div class="training-card animate-fade-up delay-1">
+            <div class="training-icon green">
+              <i class="fas fa-clipboard-check"></i>
+            </div>
+            <div class="training-info">
+              <h4>NABH Standards &amp; Accreditation</h4>
+              <p>National Accreditation Board for Hospitals standards, documentation &amp; audit preparation</p>
+              <span class="training-type">Compliance Training</span>
+            </div>
+          </div>
+          <div class="training-card animate-fade-up delay-2">
+            <div class="training-icon orange">
+              <i class="fas fa-first-aid"></i>
+            </div>
+            <div class="training-info">
+              <h4>Basic Life Support (BLS)</h4>
+              <p>CPR techniques, AED usage, and emergency response protocols for clinical environments</p>
+              <span class="training-type">Clinical Certification</span>
+            </div>
+          </div>
+          <div class="training-card animate-fade-up delay-3">
+            <div class="training-icon purple">
+              <i class="fas fa-shield-virus"></i>
+            </div>
+            <div class="training-info">
+              <h4>Infection Control &amp; Patient Safety</h4>
+              <p>Hospital-acquired infection prevention, sterilization protocols &amp; biosafety practices</p>
+              <span class="training-type">Safety Training</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS SECTION ===================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Portfolio</span>
+        <h2 class="section-title">Projects</h2>
+        <div class="section-divider"><span></span></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card animate-fade-up">
+          <div class="project-img">
+            <div class="project-icon-bg blue-bg">
+              <i class="fas fa-database"></i>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category">Hospital Management</span>
+            <h3>Biomedical Equipment Database &amp; Tracking System</h3>
+            <p>Developed a comprehensive MS Excel-based equipment tracking system for managing inventory, AMC/CMC dates, PPM schedules, and breakdown history for 500+ medical devices across all departments.</p>
+            <div class="project-tech">
+              <span>MS Excel</span>
+              <span>VBA Macros</span>
+              <span>Data Management</span>
+            </div>
+            <div class="project-outcomes">
+              <span class="outcome"><i class="fas fa-check"></i> Reduced equipment downtime by 30%</span>
+              <span class="outcome"><i class="fas fa-check"></i> Streamlined NABH audit documentation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card animate-fade-up delay-1">
+          <div class="project-img">
+            <div class="project-icon-bg green-bg">
+              <i class="fas fa-heartbeat"></i>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category">Final Year Project</span>
+            <h3>Wireless Patient Monitoring System</h3>
+            <p>Designed and implemented a prototype wireless patient monitoring system that transmits vital parameters (ECG, SpO2, temperature, BP) via Bluetooth to a central monitoring station using Arduino and LabVIEW.</p>
+            <div class="project-tech">
+              <span>Arduino</span>
+              <span>LabVIEW</span>
+              <span>Bluetooth</span>
+              <span>Sensors</span>
+            </div>
+            <div class="project-outcomes">
+              <span class="outcome"><i class="fas fa-check"></i> Real-time multi-parameter monitoring</span>
+              <span class="outcome"><i class="fas fa-check"></i> Wireless range up to 50 meters</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card animate-fade-up delay-2">
+          <div class="project-img">
+            <div class="project-icon-bg orange-bg">
+              <i class="fas fa-file-medical-alt"></i>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category">Process Improvement</span>
+            <h3>PPM &amp; Maintenance SOP Development</h3>
+            <p>Created standardized PPM checklists and Standard Operating Procedures (SOPs) for 15+ categories of medical equipment, ensuring consistency in maintenance practices and NABH compliance.</p>
+            <div class="project-tech">
+              <span>SOP Writing</span>
+              <span>Quality Management</span>
+              <span>NABH</span>
+            </div>
+            <div class="project-outcomes">
+              <span class="outcome"><i class="fas fa-check"></i> 100% compliance in NABH audit</span>
+              <span class="outcome"><i class="fas fa-check"></i> Standardized maintenance across hospital</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card animate-fade-up delay-3">
+          <div class="project-img">
+            <div class="project-icon-bg purple-bg">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category">Procurement</span>
+            <h3>Vendor Rationalization &amp; AMC Optimization</h3>
+            <p>Led a vendor rationalization initiative that evaluated 20+ equipment suppliers and consolidated AMC/CMC contracts, resulting in significant cost savings while maintaining service quality standards.</p>
+            <div class="project-tech">
+              <span>Vendor Management</span>
+              <span>Cost Analysis</span>
+              <span>Procurement</span>
+            </div>
+            <div class="project-outcomes">
+              <span class="outcome"><i class="fas fa-check"></i> 20% reduction in maintenance costs</span>
+              <span class="outcome"><i class="fas fa-check"></i> Improved vendor response time by 40%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ACHIEVEMENTS SECTION ===================== -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Honors &amp; Recognition</span>
+        <h2 class="section-title">Achievements</h2>
+        <div class="section-divider"><span></span></div>
+      </div>
+
+      <div class="achievements-grid">
+
+        <div class="achievement-card animate-fade-up gold-achievement">
+          <div class="achievement-icon">
+            <i class="fas fa-medal"></i>
+          </div>
+          <div class="achievement-body">
+            <h3>Gold Medal – B.Tech BMI</h3>
+            <p>Awarded the prestigious Gold Medal for achieving the highest academic performance in Bachelor of Technology (Biomedical Instrumentation) at Gujarat University, 2018.</p>
+            <span class="achievement-year">2018</span>
+          </div>
+        </div>
+
+        <div class="achievement-card animate-fade-up delay-1">
+          <div class="achievement-icon blue-icon">
+            <i class="fas fa-hospital-symbol"></i>
+          </div>
+          <div class="achievement-body">
+            <h3>NABH Accreditation Contribution</h3>
+            <p>Key contributor to Sterling Accuris Wellness successfully achieving NABH accreditation by preparing comprehensive biomedical documentation, compliance records, and supporting audit activities.</p>
+            <span class="achievement-year">2021</span>
+          </div>
+        </div>
+
+        <div class="achievement-card animate-fade-up delay-2">
+          <div class="achievement-icon green-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="achievement-body">
+            <h3>Zero Critical Downtime Achievement</h3>
+            <p>Maintained zero critical life-support equipment downtime for 12 consecutive months at Sterling Accuris by implementing a proactive PPM schedule and robust backup equipment management.</p>
+            <span class="achievement-year">2022–2023</span>
+          </div>
+        </div>
+
+        <div class="achievement-card animate-fade-up delay-3">
+          <div class="achievement-icon orange-icon">
+            <i class="fas fa-users-cog"></i>
+          </div>
+          <div class="achievement-body">
+            <h3>Staff Training Program Lead</h3>
+            <p>Designed and delivered comprehensive biomedical equipment training programs for 100+ clinical staff members, significantly reducing user-error incidents across all hospital departments.</p>
+            <span class="achievement-year">2020–2024</span>
+          </div>
+        </div>
+
+        <div class="achievement-card animate-fade-up delay-1">
+          <div class="achievement-icon purple-icon">
+            <i class="fas fa-award"></i>
+          </div>
+          <div class="achievement-body">
+            <h3>Best Employee Recognition</h3>
+            <p>Recognized as a top performer for exceptional dedication, technical expertise, and commitment to maintaining the highest standards of equipment management and patient safety.</p>
+            <span class="achievement-year">2023</span>
+          </div>
+        </div>
+
+        <div class="achievement-card animate-fade-up delay-2">
+          <div class="achievement-icon teal-icon">
+            <i class="fas fa-coins"></i>
+          </div>
+          <div class="achievement-body">
+            <h3>Cost Optimization – AMC Management</h3>
+            <p>Achieved 20%+ reduction in annual maintenance contract costs through strategic vendor negotiations and implementing in-house repair capabilities for common equipment faults.</p>
+            <span class="achievement-year">2022</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Contact Me</h2>
+        <div class="section-divider"><span></span></div>
+        <p class="section-subtitle">I'm open to new opportunities, collaborations, and professional conversations. Feel free to reach out!</p>
+      </div>
+
+      <div class="contact-wrapper">
+
+        <!-- Contact Info Cards -->
+        <div class="contact-info animate-slide-left">
+          <div class="contact-card">
+            <div class="contact-card-icon phone">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div class="contact-card-body">
+              <h4>Phone</h4>
+              <a href="tel:+919724841765">+91 9724841765</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon email">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-card-body">
+              <h4>Email</h4>
+              <a href="mailto:kaushikkoshti628@gmail.com">kaushikkoshti628@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon location">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-card-body">
+              <h4>Location</h4>
+              <span>Ahmedabad, Gujarat, India</span>
+            </div>
+          </div>
+
+          <!-- Resume Download -->
+          <div class="resume-download-box">
+            <div class="resume-icon">
+              <i class="fas fa-file-pdf"></i>
+            </div>
+            <div class="resume-text">
+              <h4>Download Resume</h4>
+              <p>Save as PDF via browser print</p>
+            </div>
+            <button onclick="window.print()" class="btn-download">
+              <i class="fas fa-download"></i> Download
+            </button>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper animate-slide-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <div class="input-wrapper">
+                <i class="fas fa-user"></i>
+                <input type="text" id="name" name="name" placeholder="Your full name" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <div class="input-wrapper">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrapper">
+                <i class="fas fa-tag"></i>
+                <input type="text" id="subject" name="subject" placeholder="Subject of your message" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrapper textarea-wrapper">
+                <i class="fas fa-comment-alt"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-submit">
+              <i class="fas fa-paper-plane"></i>
+              <span>Send Message</span>
+            </button>
+
+            <!-- Success/Error feedback -->
+            <div class="form-feedback" id="formFeedback"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">
+            <i class="fas fa-heartbeat"></i> Kaushik Koshti
+          </span>
+          <p>Biomedical Engineer | Gold Medalist | Founder – K2 Enterprise</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-phone"></i> +91 9724841765</li>
+            <li><i class="fas fa-envelope"></i> kaushikkoshti628@gmail.com</li>
+            <li><i class="fas fa-map-marker-alt"></i> Ahmedabad, Gujarat, India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Kaushik Koshti. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i> for Healthcare Excellence</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== SCROLL TO TOP BUTTON ===================== -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
